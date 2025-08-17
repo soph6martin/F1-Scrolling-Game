@@ -1,0 +1,36 @@
+Read Me
+/*
+
+Theme
+The theme of my game is based around formula one where the user plays as Carlos Sainz
+as he tries to keep his racing seat for the next season. 
+
+Details 
+In the game I added a car part entity which does not increase the user's points but
+increases the number of times the user can crash. I also added a speed increase each time 
+the user collides with a DRS block thus making the game faster paced and increasing the difficulty
+when the player is doing well. I chose to have the DRS blocks count for double the points of the
+trophies to make colliding with them more preferable. Also, each time a player hits a car their crashes 
+left counter decreases and the game speed resets to its default speed thus slowing the game down 
+if the player previously collided with a DRS block. This all allows for more complexity as the game 
+speed varies and the amount of crashes left can increase and decrease throughout the game.
+I also added win/lose state splash screens to make the game more engaging and complete when a win or 
+lose state was reached as well as increasing the number of points to win to add to the difficulty.
+
+Win/Lose States
+The game ends when the player either collects 500 or more points or the player crashes with more
+cars than the amount of crashes left.
+
+Sources
+image for carpart: https://pixel-car-racer.fandom.com/wiki/Parts 
+image for carlos face: https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.ebayimg.com%2Fimages%2Fg%2F-KAAAOSwHwdjakbp%2Fs-l1600.jpg&tbnid=RheQLWENfTTLAM&vet=12ahUKEwjfqZ6X0eeFAxUXBWIAHcovCrQQMygHegQIARBV..i&imgrefurl=https%3A%2F%2Fwww.ebay.com%2Fitm%2F165766920912&docid=Kj2D-s5xPwtZvM&w=1000&h=1000&q=carlos%20sainz%20face&ved=2ahUKEwjfqZ6X0eeFAxUXBWIAHcovCrQQMygHegQIARBV
+image for trophy: https://www.vecteezy.com/free-vector/pixel-trophy
+image for drs: https://www.redbubble.com/i/sticker/DRS-Activated-F1-Design-by-davidspeed/98040658.EJUG5 
+splash screen for lose state: https://giphy.com/gifs/sitting-sit-carlos-sainz-jr-XgCZuEGt5yzMFcl0ov
+splash screen for win state: https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.wattpad.com%2F1060268373-heart-like-yours-carlos-sainz-jr-heart-like-yours&psig=AOvVaw3T7bGvnLdj5R56keHeMWPo&ust=1714487281090000&source=images&cd=vfe&opi=89978449&ved=0CBIQjhxqFwoTCPCPp_7Q54UDFQAAAAAdAAAAABAD
+image for background road: https://www.vectorstock.com/royalty-free-vector/road-pixel-art-style-texture-vector-46421425 
+
+splash screen: canva template
+https://www.canva.com/design/DAGDzgxKUvw/biuHNUwYp5u3tU03BWtJyg/edit?set.doctype=TACQ-gtv2Yk%3A1&set.category.id=tAExRLg81RI&set.csrf-token=wx_MWyg73LqQRwPiQXYoINWWusBsZcDTypYDVx5QDBCElbxQp4WCvFhGclmHU0bL2a4CaGhYoeyf7HNRgOML5ZYptRDuRpHy9vTTXSInq6416sSW3kxc4E0PyS8yuXfODkUV8TaITSRSDlJ77dq4VNYn3PY
+
+/*
